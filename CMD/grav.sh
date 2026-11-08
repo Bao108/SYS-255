@@ -54,6 +54,7 @@ firewall-cmd --permanent --add-service=http
 firewall-cmd --reload
 systemctl enable --now httpd
 systemctl restart httpd
+systemctl start httpd
 
 echo "Done! Open http://$(hostname -I | awk '{print $1}')/ on your Windows host."
 echo "Go to /admin to create your admin login."
