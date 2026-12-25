@@ -1,6 +1,6 @@
 # SYS-255: Systems Administration Tech Journal
 
-A documented small-business style network, built from an empty virtual environment: a firewall, a Windows domain, Linux servers, a file server and a website. This repository holds the scripts I wrote for it. The [wiki](https://github.com/Bao108/SYS-255/wiki/SYS%E2%80%90255) holds the lab-by-lab documentation.
+A documented small-business style network, built using Proxmox virtual environment: a firewall, a Windows domain, Linux servers, a file server and a website. This repository holds the scripts I wrote for it. The [wiki](https://github.com/Bao108/SYS-255/wiki/SYS%E2%80%90255) holds the lab-by-lab documentation.
 
 ## Overview
 
