@@ -6,7 +6,6 @@ A documented small-business style network, built from an empty virtual environme
 
 | | |
 |---|---|
-| **Type** | Course labs and assessments (SYS-255) |
 | **Focus** | Windows and Linux administration, identity management, automation |
 | **Platforms** | Proxmox, pfSense, Windows Server, Windows client, Rocky Linux |
 | **Services** | Active Directory, DNS, DHCP, Group Policy, file shares, Apache, SSH |
